@@ -711,3 +711,17 @@ h2 { font-size: clamp(34px, 5.6vw, 64px); line-height: 1.06; letter-spacing: -0.
 
 /* Contraste AA: texto oscuro sobre el dorado en modo oscuro */
 @media (prefers-color-scheme: dark) { .btn:not(.btn-ghost):not(.btn-soon), .soon-badge { color: var(--btn-text); } }
+
+/* Teléfono angosto: nada debe ensanchar la página */
+.hero-shot { overflow-x: clip; }
+.doc p, .doc li { overflow-wrap: anywhere; }
+@media (max-width: 360px) {
+  .nav-end { gap: 6px; }
+  .nav-end > a.btn { display: none !important; }
+  .nav-in { gap: 6px; padding-left: 10px; padding-right: 10px; }
+  .lang-toggle a, .lang-toggle span { padding-left: 8px; padding-right: 8px; }
+  .nav .brand { font-size: 15px; white-space: nowrap; }
+  .demo-phone, .demo-stage, .demo-bar, .show-item { min-width: 0; max-width: 100%; }
+  .demo-bar { flex-wrap: wrap; justify-content: center; }
+  .price-card .amount { font-size: 2.5rem; overflow-wrap: anywhere; }
+}
