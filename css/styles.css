@@ -708,3 +708,6 @@ h2 { font-size: clamp(34px, 5.6vw, 64px); line-height: 1.06; letter-spacing: -0.
 .jgl-home img{width:28px;height:28px;border-radius:7px;display:block}
 .jgl-home:hover{text-decoration:none;opacity:.85}
 .jgl-home:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:7px}
+
+/* Contraste AA: texto oscuro sobre el dorado en modo oscuro */
+@media (prefers-color-scheme: dark) { .btn:not(.btn-ghost):not(.btn-soon), .soon-badge { color: var(--btn-text); } }
